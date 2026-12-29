@@ -1,0 +1,11 @@
+Model Information:
+* title:	Toyota GR Supra
+* source:	https://sketchfab.com/3d-models/toyota-gr-supra-371c9c1ded6440699b7c261c0fb82a2c
+* author:	J5nnym1r™ (https://sketchfab.com/Wekfest23)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Toyota GR Supra" (https://sketchfab.com/3d-models/toyota-gr-supra-371c9c1ded6440699b7c261c0fb82a2c) by J5nnym1r™ (https://sketchfab.com/Wekfest23) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)

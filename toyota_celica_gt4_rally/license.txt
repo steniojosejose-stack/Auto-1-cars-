@@ -1,0 +1,11 @@
+Model Information:
+* title:	Toyota Celica GT4 Rally
+* source:	https://sketchfab.com/3d-models/toyota-celica-gt4-rally-6e63b42ef7ab4d8d98b9990b0caad704
+* author:	ColdLasagna (https://sketchfab.com/ColdLasagna)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Toyota Celica GT4 Rally" (https://sketchfab.com/3d-models/toyota-celica-gt4-rally-6e63b42ef7ab4d8d98b9990b0caad704) by ColdLasagna (https://sketchfab.com/ColdLasagna) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
